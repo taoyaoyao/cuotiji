@@ -1,0 +1,200 @@
+{
+  "research_goal": "系统梳理基于450MHz频段的5G技术体系，包括标准进展、频谱分配、技术特性、产业链成熟度和应用前景，为通信行业技术决策提供参考依据。",
+  "scope": {
+    "objects": ["5G NR 450MHz频段技术", "3GPP标准中n72/n73等低频段定义", "450MHz与5G RedCap融合方案", "全球450MHz频谱分配现状"],
+    "time_range": "2017年(3GPP Rel-15起)至2026年5月",
+    "region": "全球视角，重点关注中国、欧洲、拉美",
+    "audience_or_use": "通信行业技术人员、网络规划工程师、政策研究者",
+    "exclusions": ["不研究4G LTE 450MHz方案", "不深入毫米波5G技术", "不研究纯卫星通信技术(仅天地一体化中的卫星备份部分)"],
+    "assumptions": ["3GPP标准是5G 450MHz技术的核心规范来源", "450MHz在5G中的主要价值是广域覆盖和深度穿透", "RedCap是5G轻量化的关键方向，与450MHz有天然互补性"]
+  },
+  "report_shape": {
+    "format_basis": [
+      {
+        "type": "domain_convention",
+        "name": "通信技术研究报告通用结构",
+        "credibility_reason": "通信行业技术研究报告通常遵循'背景-标准-技术-产业-应用-展望'的逻辑链",
+        "what_extracted": "技术背景与标准进展、核心技术特性、产业链分析、应用场景、挑战与展望的章节结构"
+      }
+    ],
+    "sections": [
+      "引言：450MHz频段与5G的交汇",
+      "全球450MHz频谱分配与标准进展",
+      "450MHz 5G核心技术特性分析",
+      "5G RedCap与450MHz的融合创新",
+      "产业链与设备生态",
+      "典型应用场景与案例",
+      "挑战、风险与展望"
+    ],
+    "mandatory_elements": [
+      "450MHz vs 中高频段覆盖能力对比表",
+      "全球主要国家/地区450MHz频谱分配表",
+      "3GPP 450MHz相关频段标准演进时间线",
+      "5G RedCap 450MHz终端能力参数表",
+      "典型应用场景与需求匹配矩阵"
+    ],
+    "style": "技术报告风格，客观严谨，对不确定信息标注来源和时间范围，避免过度推断"
+  },
+  "completion_criteria": [
+    "每个维度的key_questions至少有2个独立来源支撑",
+    "频谱分配和标准进展信息已交叉验证",
+    "技术特性分析有定量数据支撑",
+    "产业链分析覆盖芯片、终端、网络设备三个环节",
+    "应用场景有实际案例或试点项目支撑"
+  ],
+  "change_notes": [],
+  "dimensions": [
+    {
+      "id": "d1",
+      "name": "全球450MHz频谱分配与3GPP标准进展",
+      "description": "梳理全球主要国家和地区的450MHz频谱分配现状，以及3GPP标准中450MHz相关频段(n72/n73等)的定义和演进",
+      "key_questions": [
+        "全球哪些国家/地区已经分配或计划分配450MHz频段用于移动通信？",
+        "3GPP标准中450MHz相关频段(n72/n73等)的定义是什么？从哪个Release开始引入？",
+        "450MHz频段在5G NR中的信道带宽、双工方式等关键参数如何定义？",
+        "中国对450MHz频段的规划和使用政策是什么？"
+      ],
+      "method": "政策文件检索、3GPP标准文档梳理、频谱管理数据库查询",
+      "search_strategy": {
+        "source_types": ["3GPP标准文档", "国家频谱管理政策", "ITU频谱分配记录", "行业分析报告"],
+        "seed_queries": [
+          "3GPP 5G NR band n72 n73 450MHz specification",
+          "450MHz spectrum allocation global mobile communication",
+          "中国450MHz频段分配 5G政策",
+          "3GPP Release 450MHz band evolution timeline"
+        ],
+        "freshness_requirement": "必须核查2024-2026年最新标准进展和政策变化",
+        "sufficiency": ["主要国家频谱分配至少有官方来源确认", "3GPP频段定义与Release版本有标准文档对应", "中国政策有工信部或信通院来源"]
+      },
+      "expected_output": "全球频谱分配现状表、3GPP标准演进时间线、关键参数定义",
+      "depends_on": [],
+      "status": "pending"
+    },
+    {
+      "id": "d2",
+      "name": "450MHz 5G核心技术特性与性能分析",
+      "description": "分析450MHz频段在5G NR中的物理层特性，包括覆盖能力、穿透性能、信道容量、与中高频段的对比",
+      "key_questions": [
+        "450MHz频段的物理层特性(波长、传播损耗、穿透能力)与中高频段相比有何优势？",
+        "450MHz 5G基站的覆盖半径和穿透深度具体数据是多少？",
+        "450MHz频段在5G NR中可支持的峰值速率和频谱效率如何？",
+        "450MHz与Massive MIMO、波束赋形等5G关键技术的兼容性如何？",
+        "450MHz频段面临哪些技术挑战(带宽受限、天线尺寸、干扰等)？"
+      ],
+      "method": "技术文献检索、链路预算分析、性能参数对比",
+      "search_strategy": {
+        "source_types": ["学术论文", "技术白皮书", "设备厂商测试报告", "3GPP技术报告"],
+        "seed_queries": [
+          "450MHz 5G NR coverage performance link budget analysis",
+          "low frequency 5G propagation penetration comparison Sub-6GHz",
+          "450MHz massive MIMO beamforming feasibility",
+          "5G 450MHz bandwidth limitation technical challenges"
+        ],
+        "freshness_requirement": "需要2023年以后的最新测试数据和技术进展",
+        "sufficiency": ["覆盖和穿透数据至少有2个独立来源", "技术挑战有业界共识支撑", "性能对比有定量数据"]
+      },
+      "expected_output": "覆盖能力对比表、穿透性能数据、技术挑战清单、与中高频段性能差异分析",
+      "depends_on": ["d1"],
+      "status": "pending"
+    },
+    {
+      "id": "d3",
+      "name": "5G RedCap与450MHz融合创新",
+      "description": "研究5G RedCap(轻量化5G)技术与450MHz频段的融合方案、产品形态和技术优势",
+      "key_questions": [
+        "5G RedCap技术标准(Rel-17/18/19)的核心特性是什么？与450MHz频段如何互补？",
+        "当前市场上有哪些5G RedCap 450MHz终端产品？关键参数如何？",
+        "RedCap 450MHz方案的功耗、成本、覆盖相比传统5G和中高频RedCap有何优势？",
+        "天地一体化(5G+卫星)方案中RedCap 450MHz扮演什么角色？"
+      ],
+      "method": "产品调研、标准分析、方案对比",
+      "search_strategy": {
+        "source_types": ["3GPP标准文档", "设备厂商产品发布", "行业展会报道", "技术博客"],
+        "seed_queries": [
+          "5G RedCap 450MHz terminal product specification",
+          "RedCap low frequency band power consumption coverage advantage",
+          "5G satellite NTN RedCap 450MHz integration",
+          "3GPP RedCap Rel-17 Rel-18 450MHz band support"
+        ],
+        "freshness_requirement": "必须核查2025-2026年最新产品发布和标准进展",
+        "sufficiency": ["产品信息有厂商官方来源", "标准特性有3GPP文档对应", "功耗和覆盖数据有测试报告或厂商数据支撑"]
+      },
+      "expected_output": "RedCap 450MHz终端参数表、功耗对比数据、天地一体化方案架构",
+      "depends_on": ["d1", "d2"],
+      "status": "pending"
+    },
+    {
+      "id": "d4",
+      "name": "产业链与设备生态分析",
+      "description": "分析450MHz 5G产业链的成熟度，包括芯片、基站设备、终端设备的供应商和产品现状",
+      "key_questions": [
+        "450MHz 5G基带芯片和射频芯片的主要供应商和产品现状如何？",
+        "哪些设备厂商提供450MHz 5G基站设备？",
+        "450MHz 5G终端(模组、CPE、工业终端)的生态成熟度如何？",
+        "450MHz频段对天线设计和射频前端器件有哪些特殊要求？"
+      ],
+      "method": "供应链调研、产品目录梳理、厂商公开信息分析",
+      "search_strategy": {
+        "source_types": ["芯片/设备厂商官网", "行业分析报告", "展会发布信息", "采购招标公告"],
+        "seed_queries": [
+          "450MHz 5G chipset baseband RF supplier",
+          "450MHz 5G base station equipment vendor",
+          "5G 450MHz terminal module CPE product",
+          "450MHz antenna design RF frontend 5G NR"
+        ],
+        "freshness_requirement": "需要2024-2026年最新产品发布和供应链动态",
+        "sufficiency": ["芯片供应商至少识别2家以上", "终端产品有具体型号和参数", "产业链各环节有对应厂商信息"]
+      },
+      "expected_output": "产业链全景图、关键厂商和产品清单、生态成熟度评估",
+      "depends_on": ["d1"],
+      "status": "pending"
+    },
+    {
+      "id": "d5",
+      "name": "典型应用场景与案例分析",
+      "description": "梳理450MHz 5G的典型应用场景，分析实际部署案例和商业价值",
+      "key_questions": [
+        "450MHz 5G最适合哪些应用场景(广域覆盖、深度覆盖、应急通信、工业物联网等)？",
+        "全球有哪些450MHz 5G的实际部署案例或试点项目？",
+        "450MHz 5G在海上作业、矿山、农业等特殊场景中的价值如何？",
+        "450MHz 5G与卫星通信、LoRa等技术的竞争与互补关系如何？"
+      ],
+      "method": "案例收集、场景分析、技术经济对比",
+      "search_strategy": {
+        "source_types": ["运营商部署公告", "行业案例报告", "学术案例研究", "技术经济分析"],
+        "seed_queries": [
+          "450MHz 5G deployment case study pilot project",
+          "5G low band rural coverage smart agriculture mining",
+          "450MHz 5G vs LoRa vs satellite IoT comparison",
+          "5G 450MHz emergency communication maritime application"
+        ],
+        "freshness_requirement": "需要2024-2026年最新部署案例",
+        "sufficiency": ["每个主要场景至少有1个实际案例或试点", "技术对比有定量数据", "商业价值有运营商或行业用户视角"]
+      },
+      "expected_output": "应用场景与需求匹配矩阵、典型案例分析、技术对比表",
+      "depends_on": ["d2", "d3"],
+      "status": "done"
+    },
+    {
+      "id": "d2",
+      "name": "450MHz 5G核心技术特性与性能分析",
+      "status": "done"
+    },
+    {
+      "id": "d3",
+      "name": "5G RedCap与450MHz融合创新",
+      "status": "done"
+    },
+    {
+      "id": "d4",
+      "name": "产业链与设备生态分析",
+      "status": "done"
+    },
+    {
+      "id": "d5",
+      "name": "典型应用场景与案例分析",
+      "status": "done"
+    }
+  ],
+  "execution_order": ["d1", "d2", "d4", "d3", "d5"]
+}

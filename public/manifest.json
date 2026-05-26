@@ -1,0 +1,17 @@
+{
+  "name": "错题本",
+  "short_name": "错题本",
+  "description": "智能错题管理应用",
+  "start_url": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "theme_color": "#1A365D",
+  "background_color": "#EDF2F7",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}
